@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>Barco Pérola Negra | Passeio de Barco em Arraial do Cabo - RJ</title>
-  <meta name="description" content="Viva o melhor passeio de barco em Arraial do Cabo a bordo do Barco Pérola Negra. Roteiro imperdível pelas praias do Caribe Brasileiro: Ilha do Farol, Prainhas do Pontal, Gruta Azul e Praia do Forno. Reserve agora!">
+  <meta name="description" content="Passeio de barco de 4 horas em Arraial do Cabo a bordo do Barco Pérola Negra. Desembarque na Ilha do Farol e Prainhas do Pontal, passagem pela Gruta Azul e mergulho na Praia do Forno.">
   <meta name="keywords" content="passeio de barco arraial do cabo, barco perola negra, arraial do cabo turismo, ilha do farol, prainhas pontal do atalaia, gruta azul, caribe brasileiro">
   <meta name="author" content="Barco Pérola Negra">
   <meta name="theme-color" content="#07121e">
 
   <!-- Open Graph / Redes Sociais -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Barco Pérola Negra | O Melhor Passeio em Arraial do Cabo">
-  <meta property="og:description" content="Navegue pelas águas mais cristalinas do Brasil com conforto, segurança e a melhor tripulação da Região dos Lagos. Reserve pelo WhatsApp!">
+  <meta property="og:title" content="Barco Pérola Negra | Passeio de Barco em Arraial do Cabo">
+  <meta property="og:description" content="Passeio de 4 horas pelas praias de Arraial do Cabo com desembarque de bote, bar a bordo e embarcação vistoriada pela Marinha.">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Barco Pérola Negra">
 
@@ -46,30 +46,29 @@
   }
   </script>
 
-  <!-- Fonte Pirata Oficial (Pirata One) para Identidade Visual Pérola Negra -->
+  <!-- Fontes Oficiais: Pirata One (Identidade) + Plus Jakarta Sans (Tipografia Moderna) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
     /* ==========================================================================
        1. VARIÁVEIS DE DESIGN & PALETA DE CORES
        Inspirada no mar turquesa do Caribe Brasileiro e na sofisticação náutica do Pérola Negra
        ========================================================================== */
     :root {
       /* Tons Escuros Pérola & Náutico */
-      --color-pearl-deep: #060d16;
-      --color-pearl-dark: #0a1422;
-      --color-pearl-surface: #101f33;
+      --color-pearl-deep: #050d17;
+      --color-pearl-dark: #0a1626;
+      --color-pearl-surface: #102136;
       --color-pearl-border: #1e3352;
 
       /* Tons Turquesa & Oceano de Arraial */
       --color-caribe-cyan: #00d2d3;
-      --color-caribe-teal: #06b6d4;
+      --color-caribe-teal: #0891b2;
       --color-caribe-blue: #0284c7;
       --color-ocean-gradient: linear-gradient(135deg, #00d2d3 0%, #0284c7 100%);
-      --color-pearl-gradient: linear-gradient(135deg, #0a1422 0%, #162a45 100%);
+      --color-pearl-gradient: linear-gradient(135deg, #0a1626 0%, #162a45 100%);
 
       /* Destaques Dourados & Sol */
       --color-gold: #f59e0b;
@@ -83,23 +82,23 @@
 
       /* Neutros & Textos */
       --color-text-main: #0f172a;
-      --color-text-muted: #64748b;
+      --color-text-muted: #475569;
       --color-text-light: #f8fafc;
       --color-text-dim: #94a3b8;
-      --color-bg-page: #f8fafc;
+      --color-bg-page: #f4f7fa;
       --color-bg-card: #ffffff;
       --color-border: #e2e8f0;
 
       /* Sombras & Efeitos */
-      --shadow-sm: 0 2px 4px rgba(0,0,0,0.04);
-      --shadow-md: 0 10px 25px -5px rgba(10, 20, 34, 0.08), 0 8px 10px -6px rgba(10, 20, 34, 0.04);
-      --shadow-lg: 0 20px 35px -8px rgba(2, 132, 199, 0.15), 0 10px 15px -3px rgba(0,0,0,0.05);
-      --shadow-glow: 0 0 25px rgba(0, 210, 211, 0.35);
+      --shadow-sm: 0 2px 6px rgba(10, 22, 38, 0.04);
+      --shadow-md: 0 12px 28px -6px rgba(10, 22, 38, 0.08), 0 6px 12px -4px rgba(10, 22, 38, 0.04);
+      --shadow-lg: 0 24px 44px -10px rgba(2, 132, 199, 0.14), 0 10px 18px -4px rgba(10, 22, 38, 0.06);
+      --shadow-glow: 0 0 28px rgba(0, 210, 211, 0.28);
 
       /* Transições & Raio */
       --radius-sm: 8px;
       --radius-md: 14px;
-      --radius-lg: 24px;
+      --radius-lg: 22px;
       --radius-full: 9999px;
       --transition-base: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -121,8 +120,8 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.6;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
       color: var(--color-text-main);
       background-color: var(--color-bg-page);
       overflow-x: hidden;
@@ -166,22 +165,21 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 16px;
-      font-size: 0.85rem;
+      padding: 6px 14px;
+      font-size: 0.78rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1px;
+      letter-spacing: 0.04em;
       border-radius: var(--radius-full);
-      background: rgba(6, 182, 212, 0.12);
+      background: rgba(8, 145, 178, 0.1);
       color: var(--color-caribe-teal);
-      border: 1px solid rgba(6, 182, 212, 0.3);
+      border: 1px solid rgba(8, 145, 178, 0.24);
       margin-bottom: 16px;
     }
 
     .section-badge.light {
-      background: rgba(255, 255, 255, 0.12);
-      color: #ffffff;
-      border-color: rgba(255, 255, 255, 0.25);
+      background: rgba(0, 210, 211, 0.12);
+      color: var(--color-caribe-cyan);
+      border-color: rgba(0, 210, 211, 0.28);
     }
 
     .section-title {
@@ -296,41 +294,7 @@
     .reveal-delay-4 { transition-delay: 0.4s; }
 
     /* ==========================================================================
-       4. TOP BANNER DE AVISOS
-       ========================================================================== */
-    .top-announcement {
-      background: var(--color-pearl-deep);
-      color: #ffffff;
-      font-size: 0.82rem;
-      padding: 8px 16px;
-      text-align: center;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-    }
-
-    .top-announcement strong {
-      color: var(--color-caribe-cyan);
-    }
-
-    .top-pulse-dot {
-      width: 8px;
-      height: 8px;
-      background-color: var(--color-caribe-cyan);
-      border-radius: 50%;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 210, 211, 0.7); }
-      70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(0, 210, 211, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 210, 211, 0); }
-    }
-
-    /* ==========================================================================
-       5. CABEÇALHO & MENU NAVEGAÇÃO
+       4. CABEÇALHO & MENU NAVEGAÇÃO
        ========================================================================== */
     .header {
       position: sticky;
@@ -610,13 +574,10 @@
 
     .hero-backdrop {
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: radial-gradient(circle at 80% 20%, rgba(6, 182, 212, 0.22) 0%, transparent 50%),
-                  radial-gradient(circle at 15% 85%, rgba(2, 132, 199, 0.25) 0%, transparent 55%),
-                  linear-gradient(180deg, #07121e 0%, #0c1a2c 100%);
+      inset: 0;
+      background:
+        linear-gradient(105deg, rgba(5, 13, 23, 0.94) 0%, rgba(10, 22, 38, 0.84) 52%, rgba(5, 13, 23, 0.90) 100%),
+        url('img/barco-aereo-perola-negra.jpg') center/cover no-repeat;
       z-index: 1;
     }
 
@@ -709,24 +670,15 @@
 
     /* Card Visual Interativo Hero */
     .hero-visual-card {
-      background: linear-gradient(145deg, rgba(16, 31, 51, 0.95), rgba(10, 20, 34, 0.98));
-      border: 1px solid rgba(0, 210, 211, 0.3);
+      background: linear-gradient(155deg, rgba(16, 33, 54, 0.92), rgba(7, 16, 28, 0.96));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(0, 210, 211, 0.28);
       border-radius: var(--radius-lg);
-      padding: 24px;
-      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.6), var(--shadow-glow);
+      padding: 22px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 28px 56px -14px rgba(0, 0, 0, 0.65), var(--shadow-glow);
       position: relative;
       overflow: hidden;
-    }
-
-    .hero-visual-card::before {
-      content: '';
-      position: absolute;
-      top: -50px;
-      right: -50px;
-      width: 150px;
-      height: 150px;
-      background: radial-gradient(circle, rgba(0, 210, 211, 0.25) 0%, transparent 70%);
-      border-radius: 50%;
     }
 
     .hero-card-header {
@@ -757,12 +709,18 @@
     .hero-photo-main-wrap {
       position: relative;
       width: 100%;
-      height: 230px;
+      height: 270px;
       border-radius: var(--radius-md);
       overflow: hidden;
-      border: 1px solid rgba(0, 210, 211, 0.4);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(0, 210, 211, 0.35);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
       background: #081525;
+    }
+
+    @media (min-width: 992px) {
+      .hero-photo-main-wrap {
+        height: 300px;
+      }
     }
 
     .hero-main-photo {
@@ -967,7 +925,7 @@
     }
 
     .itinerary-visual {
-      height: 220px;
+      height: 240px;
       position: relative;
       overflow: hidden;
       display: flex;
@@ -1183,8 +1141,8 @@
       position: relative;
       border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid rgba(0, 210, 211, 0.3);
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(0, 210, 211, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 18px 38px rgba(0, 0, 0, 0.42);
       background: #0f1f33;
     }
 
@@ -1258,6 +1216,7 @@
     .boat-card {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
       border-radius: var(--radius-lg);
       padding: 32px 26px;
       transition: all var(--transition-base);
@@ -1928,15 +1887,29 @@
         display: block;
       }
     }
+
+    .hero-thumb-btn:focus-visible,
+    .panoramic-thumb-btn:focus-visible,
+    .faq-question:focus-visible {
+      outline: 2px solid var(--color-caribe-cyan);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
   </style>
 </head>
 <body>
-
-  <!-- 1. TOP ANNOUNCEMENT BAR -->
-  <aside class="top-announcement" aria-label="Aviso de alta temporada">
-    <span class="top-pulse-dot" aria-hidden="true"></span>
-    <span>🌊 <strong>Alta Temporada em Arraial do Cabo:</strong> Embarques diários com vagas limitadas no Cais da Praia dos Anjos.</span>
-  </aside>
 
   <!-- 2. HEADER & NAVEGAÇÃO -->
   <header class="header" id="cabecalho">
@@ -2029,7 +2002,7 @@
           </h1>
 
           <p class="hero-description">
-            Suba a bordo do <strong>Barco Pérola Negra</strong> e descubra o Caribe Brasileiro como você sempre sonhou: paradas nas praias de areia branca mais perfeitas do Brasil, águas azul-turquesa cristalinas, bar a bordo, música de qualidade e máxima segurança para toda a sua família.
+            Passe 4 horas navegando pelo mar turquesa de Arraial do Cabo a bordo do <strong>Barco Pérola Negra</strong>. Você desembarca de bote na areia branca da Ilha do Farol e das Prainhas do Pontal, mergulha com tartarugas na Praia do Forno e aproveita o deck panorâmico com bar a bordo e música ambiente.
           </p>
 
           <div class="hero-actions">
@@ -2037,10 +2010,10 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
               </svg>
-              Garantir Vaga no WhatsApp
+              Reservar Minha Vaga no WhatsApp
             </a>
             <a href="#roteiro" class="btn btn-outline-light">
-              Explorar Roteiro
+              Ver Roteiro de 4 Horas
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="12" y1="5" x2="12" y2="19"></line>
                 <polyline points="19 12 12 19 5 12"></polyline>
@@ -2104,7 +2077,7 @@
             </div>
             <div class="authority-text">
               <h4>Marinha do Brasil</h4>
-              <p>Embarcação 100% vistoriada</p>
+              <p>Embarcação vistoriada</p>
             </div>
           </div>
 
@@ -2113,8 +2086,8 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
             </div>
             <div class="authority-text">
-              <h4>CADASTUR Oficial</h4>
-              <p>Turismo legal e certificado</p>
+              <h4>Registro no CADASTUR</h4>
+              <p>Operação regularizada</p>
             </div>
           </div>
 
@@ -2133,8 +2106,8 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
             </div>
             <div class="authority-text">
-              <h4>Top Avaliado 4.9★</h4>
-              <p>Excelência no Google & Insta</p>
+              <h4>Nota 4.9 no Google</h4>
+              <p>Avaliações reais de passageiros</p>
             </div>
           </div>
         </div>
@@ -2146,9 +2119,9 @@
       <div class="container">
         <div class="section-title-wrap reveal">
           <span class="section-badge">Roteiro Completo • 4 Horas</span>
-          <h2 class="section-title">As Praias mais Deslumbrantes do <span class="highlight">Caribe Brasileiro</span></h2>
+          <h2 class="section-title">4 Horas Pelas Águas Mais Cristalinas do <span class="highlight">Caribe Brasileiro</span></h2>
           <p class="section-subtitle">
-            Nosso roteiro foi desenhado para você aproveitar o melhor de Arraial do Cabo com tranquilidade: desembarque nas praias com bote de apoio, paradas para nadar e fotos épicas nos monumentos naturais.
+            Um roteiro sem correria para você mergulhar, caminhar na areia branca e fotografar os principais cartões-postais de Arraial do Cabo com apoio total da nossa tripulação.
           </p>
         </div>
 
@@ -2167,11 +2140,11 @@
               <span class="itinerary-step">Parada 01</span>
               <h3 class="itinerary-title">Praia da Ilha do Farol</h3>
               <p class="itinerary-text">
-                Eleita pela UNESCO e pelo INPE como uma das praias mais perfeitas e puras do Brasil. Área de preservação controlada pela Marinha, com dunas brancas como neve e água cristalina nível caribenho.
+                Reconhecida pela UNESCO e pelo INPE pela pureza de suas águas, a Ilha do Farol tem acesso controlado pela Marinha. Areia fina e branca, dunas preservadas e um mar transparente onde você enxerga os pés mesmo dentro da água.
               </p>
               <div class="itinerary-tips">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                <span>Dica: É proibido levar garrafas descartáveis e alimentos para a areia.</span>
+                <span>Por ser área de preservação, não é permitido levar garrafas descartáveis ou alimentos para a areia.</span>
               </div>
             </div>
           </article>
@@ -2190,11 +2163,11 @@
               <span class="itinerary-step">Parada 02</span>
               <h3 class="itinerary-title">Prainhas do Pontal do Atalaia</h3>
               <p class="itinerary-text">
-                O cartão-postal mais famoso de Arraial! Duas praias que se unem na maré baixa. Cenário da icônica escadaria de madeira e da Gruta do Amor, perfeito para nadar e tirar as fotos mais lindas da sua viagem.
+                Duas faixas de areia branca que se unem na maré baixa, junto à escadaria de madeira e à Gruta do Amor. Tempo livre para nadar em águas calmas e tirar fotos.
               </p>
               <div class="itinerary-tips">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                <span>Descemos de bote até a areia com total conforto e sem esforço.</span>
+                <span>Nosso bote motorizado leva você até a beira da areia, sem precisar nadar com seus pertences.</span>
               </div>
             </div>
           </article>
@@ -2213,7 +2186,7 @@
               <span class="itinerary-step">Passagem Especial</span>
               <h3 class="itinerary-title">Gruta Azul, Fenda & Gorila</h3>
               <p class="itinerary-text">
-                Navegação rente às imponentes falésias rochosas em mar aberto. Conheça a misteriosa <strong>Fenda de N. Sra. de Assunção</strong>, a <strong>Pedra do Gorila</strong> e a lendária <strong>Gruta Azul</strong> refletida no oceano.
+                Navegação próxima às falésias em mar aberto para observar de perto a <strong>Fenda de N. Sra. de Assunção</strong>, a <strong>Pedra do Gorila</strong> e o reflexo azul-intenso da <strong>Gruta Azul</strong>.
               </p>
               <!-- Miniaturas Clicáveis para Alternar Fotos -->
               <div class="itinerary-panoramic-thumbs" role="tablist" aria-label="Fotos do circuito panorâmico">
@@ -2232,7 +2205,7 @@
               </div>
               <div class="itinerary-tips">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                <span>Momento com paradas estratégicas para registrar as melhores fotos!</span>
+                <span>O comandante reduz a velocidade nos melhores ângulos para todo mundo fotografar com calma.</span>
               </div>
             </div>
           </article>
@@ -2251,7 +2224,7 @@
               <span class="itinerary-step">Parada 03</span>
               <h3 class="itinerary-title">Praia do Forno (Parada para Mergulho Livre)</h3>
               <p class="itinerary-text">
-                Enseada de águas calmas, mornas e com visibilidade impressionante. A embarcação ancora com segurança para você saltar no mar, nadar com snorkel e flutuadores ao redor do barco. Ponto frequentado assiduamente por tartarugas marinhas e cardumes multicoloridos!
+                Águas calmas, mais mornas e com alta visibilidade ao redor da enseada. Atracamos com segurança para você saltar direto do barco e nadar com flutuadores ao lado de tartarugas marinhas e cardumes coloridos.
               </p>
             </div>
           </article>
@@ -2269,11 +2242,11 @@
               <span class="itinerary-step">Ponto de Encontro</span>
               <h3 class="itinerary-title">Cais da Marina dos Pescadores</h3>
               <p class="itinerary-text">
-                Localizado na Praia dos Anjos. Recepção organizada pela nossa equipe, checagem de vouchers, suporte no pagamento da taxa portuária e embarque tranquilo.
+                Embarque organizado na Praia dos Anjos, com recepção da nossa equipe uniformizada, conferência rápida da reserva e orientação para o pagamento da taxa portuária.
               </p>
               <div class="itinerary-tips">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                <span>Recomendamos chegar 30 minutos antes do horário de embarque.</span>
+                <span>Chegue com 30 minutos de antecedência para fazer o embarque com tranquilidade.</span>
               </div>
             </div>
           </article>
@@ -2288,7 +2261,7 @@
           <span class="section-badge light">Estrutura & Conforto</span>
           <h2 class="section-title light">A Experiência a Bordo do <span class="highlight">Pérola Negra</span></h2>
           <p class="section-subtitle light">
-            Muito mais que um transporte marítimo: um passeio inesquecível pensado para você relaxar, contemplar a natureza exuberante e curtir momentos especiais com diversão e tranquilidade para toda a família.
+            Uma embarcação temática de dois andares preparada para você apreciar a paisagem com conforto, boa música em volume agradável e estrutura completa para casais, amigos e famílias.
           </p>
         </div>
 
@@ -2304,7 +2277,7 @@
               </span>
               <h3 class="boat-spotlight-title">Solário 360° & Vista Panorâmica</h3>
               <p class="boat-spotlight-text">
-                Andar superior aberto para quem quer tomar sol, sentir a brisa do mar, contemplar as falésias e curtir a navegação com a vista mais bonita de Arraial do Cabo.
+                Andar superior aberto para sentir a brisa do oceano, tomar sol e ter uma visão livre das falésias e do mar turquesa durante toda a navegação.
               </p>
             </div>
           </div>
@@ -2319,7 +2292,7 @@
               </span>
               <h3 class="boat-spotlight-title">Conforto nos 2 Andares</h3>
               <p class="boat-spotlight-text">
-                Deck inferior 100% coberto com bar a bordo, assentos confortáveis, banheiros higienizados e bote motorizado para desembarque rápido na areia.
+                Deck inferior coberto com assentos para toda a família, bar completo, banheiros higienizados e bote motorizado para desembarcar direto na praia.
               </p>
             </div>
           </div>
@@ -2333,7 +2306,7 @@
             </div>
             <h3 class="boat-card-title">Bar a Bordo Completo</h3>
             <p class="boat-card-desc">
-              Caipirinhas de frutas tropicais feitas na hora, cerveja estupidamente gelada, refrigerantes, água mineral, água de coco e espetinhos saborosos para beliscar navegando.
+              Caipirinhas de frutas preparadas na hora, cerveja gelada, refrigerantes, água mineral, água de coco e espetinhos para aproveitar sem sair do barco.
             </p>
           </div>
 
@@ -2342,9 +2315,9 @@
             <div class="boat-card-icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
             </div>
-            <h3 class="boat-card-title">Música & Boa Energia</h3>
+            <h3 class="boat-card-title">Música & Clima Agradável</h3>
             <p class="boat-card-desc">
-              Trilha sonora agradável e alto astral em volume moderado na medida certa: diversão descontraída sem tirar a paz de quem quer contemplar a paisagem e relaxar com a família.
+              Trilha sonora envolvente em volume equilibrado para animar o trajeto sem atrapalhar quem quer conversar, descansar e ouvir o som do mar.
             </p>
           </div>
 
@@ -2353,9 +2326,9 @@
             <div class="boat-card-icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
             </div>
-            <h3 class="boat-card-title">Segurança 100% Certificada</h3>
+            <h3 class="boat-card-title">Segurança Certificada pela Marinha</h3>
             <p class="boat-card-desc">
-              Coletes salva-vidas homologados pela Marinha para todas as idades (inclusive infantis), boias circulares e espaguetes de flutuação para curtir a água com total serenidade.
+              Coletes salva-vidas homologados para adultos e crianças, boias circulares e espaguetes flutuadores para você entrar na água com confiança.
             </p>
           </div>
 
@@ -2366,7 +2339,7 @@
             </div>
             <h3 class="boat-card-title">Área Coberta & Deck Solário</h3>
             <p class="boat-card-desc">
-              Conforto para todos os gostos: ampla área sombreada com bancos confortáveis para quem quer fugir do sol forte, e solário aberto para quem quer pegar aquele bronzeado caribenho.
+              Você escolhe como quer curtir: bancos na sombra no andar inferior para descansar do sol ou o deck superior aberto para pegar um bronzeado.
             </p>
           </div>
 
@@ -2377,7 +2350,7 @@
             </div>
             <h3 class="boat-card-title">Banheiros a Bordo M/F</h3>
             <p class="boat-card-desc">
-              Toaletes separados masculino e feminino limpos e higienizados regularmente durante todo o passeio para seu conforto e de sua família.
+              Toaletes masculino e feminino limpos e abastecidos durante todo o passeio.
             </p>
           </div>
 
@@ -2388,7 +2361,7 @@
             </div>
             <h3 class="boat-card-title">Bote de Apoio para Desembarque</h3>
             <p class="boat-card-desc">
-              Você não precisa nadar até a areia para conhecer as praias! Nosso bote inflável motorizado leva você e sua família direto até a beira do mar com total comodidade.
+              Chegue seco e com conforto às praias: nosso bote inflável leva e busca os passageiros até onde a água bate no tornozelo.
             </p>
           </div>
         </div>
@@ -2400,9 +2373,9 @@
       <div class="container">
         <div class="section-title-wrap reveal">
           <span class="section-badge">Transparência Total</span>
-          <h2 class="section-title">O que está Incluso e Dicas de Bagagem</h2>
+          <h2 class="section-title">O que Está Incluso e o que Levar na Mochila</h2>
           <p class="section-subtitle">
-            Sem pegadinhas ou surpresas. Saiba exatamente o que esperar antes de embarcar no Barco Pérola Negra.
+            Todas as informações claras antes de você reservar, para curtir o dia no mar sem imprevistos.
           </p>
         </div>
 
@@ -2416,7 +2389,7 @@
             <ul class="transparency-list">
               <li>
                 <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Navegação de ~4 horas pelas principais praias e ilhas</span>
+                <span>Navegação de cerca de 4 horas pelas principais praias e ilhas</span>
               </li>
               <li>
                 <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -2454,11 +2427,11 @@
               </li>
               <li>
                 <svg class="icon-info" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                <span>Consumo de bebidas, drinks e petiscos no bar a bordo (opcional).</span>
+                <span>Consumo de bebidas e petiscos no bar a bordo.</span>
               </li>
               <li>
                 <svg class="icon-info" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                <span>Ensaio fotográfico profissional / fotos subaquáticas (serviço opcional de fotógrafo parceiro a bordo).</span>
+                <span>Fotos subaquáticas com fotógrafo parceiro a bordo (serviço opcional).</span>
               </li>
             </ul>
           </div>
@@ -2503,9 +2476,9 @@
       <div class="container">
         <div class="section-title-wrap reveal">
           <span class="section-badge">Avaliações Verificadas</span>
-          <h2 class="section-title">O que diz quem navegou no <span class="highlight">Pérola Negra</span></h2>
+          <h2 class="section-title">Quem Navegou no <span class="highlight">Pérola Negra</span> Recomenda</h2>
           <p class="section-subtitle">
-            Transparência e satisfação real de casais, grupos de amigos e famílias que viveram o melhor dia das férias em Arraial do Cabo.
+            Relatos reais de casais, famílias e grupos de amigos que escolheram o Pérola Negra para conhecer Arraial do Cabo.
           </p>
         </div>
 
@@ -2517,7 +2490,7 @@
                 <div class="review-avatar" aria-hidden="true">MC</div>
                 <div class="review-user">
                   <h4>Mariana Castro</h4>
-                  <span>São Paulo, SP • Turista Verificado</span>
+                  <span>São Paulo, SP</span>
                 </div>
               </div>
               <div class="review-stars" aria-label="Avaliação: 5 estrelas">
@@ -2528,7 +2501,7 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
               </div>
               <p class="review-text">
-                "Passeio impecável! A energia do Barco Pérola Negra é contagiante. Os marinheiros foram super gentis e cuidadosos. A parada na Ilha do Farol parecia um sonho de tão azul que era a água. O bar a bordo tem caipirinhas maravilhosas. Voltarei com certeza!"
+                "Os marinheiros foram muito atenciosos do início ao fim. A água na Ilha do Farol estava super clara e o bar a bordo ajuda muito com caipirinha feita na hora."
               </p>
             </div>
             <div class="review-badge-verified">
@@ -2544,7 +2517,7 @@
                 <div class="review-avatar" aria-hidden="true" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">RS</div>
                 <div class="review-user">
                   <h4>Rodrigo Silva</h4>
-                  <span>Belo Horizonte, MG • Família com crianças</span>
+                  <span>Belo Horizonte, MG • Com a família</span>
                 </div>
               </div>
               <div class="review-stars" aria-label="Avaliação: 5 estrelas">
@@ -2555,7 +2528,7 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
               </div>
               <p class="review-text">
-                "Fomos com meu filho de 4 anos e minha esposa. Eu estava apreensivo com o desembarque, mas o bote de apoio facilitou tudo! Totalmente seguro, coletes infantis certinhos e banheiros bem limpos. Recomendo de olhos fechados para quem viaja em família."
+                "Fui com minha esposa e nosso filho de 4 anos. Tinha receio de como seria descer até a praia com criança, mas o bote de apoio deixa bem na beirinha da areia. Colete infantil certinho e banheiro limpo."
               </p>
             </div>
             <div class="review-badge-verified">
@@ -2582,7 +2555,7 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
               </div>
               <p class="review-text">
-                "As fotos que tiramos na Gruta Azul e nas Prainhas do Pontal parecem pintura! A tripulação do Pérola Negra foi nota 10, o som animou muito o grupo e na Praia do Forno vimos até tartarugas nadando bem pertinho do barco. Inesquecível!"
+                "Conseguimos tirar ótimas fotos nas Prainhas do Pontal e na Gruta Azul. Na parada da Praia do Forno ainda vimos tartarugas nadando perto do barco."
               </p>
             </div>
             <div class="review-badge-verified">
@@ -2595,10 +2568,10 @@
         <!-- Box de Link para Google & Instagram -->
         <div class="google-cta-box reveal">
           <h4 style="font-size: 1.15rem; font-weight: 800; color: var(--color-pearl-dark); margin-bottom: 8px;">
-            Quer ver fotos e vídeos reais do nosso passeio todos os dias?
+            Quer ver como foi o passeio hoje em Arraial do Cabo?
           </h4>
           <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 20px;">
-            Acompanhe os stories e publicações mais recentes direto no nosso Instagram oficial e avaliações no Google.
+            Acompanhe nossos stories diários no Instagram e leia outras avaliações no Google.
           </p>
           <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
             <a href="https://www.instagram.com/perolanegraarraial/" target="_blank" rel="noopener noreferrer" class="btn btn-ocean btn-sm">
@@ -2651,7 +2624,7 @@
             </button>
             <div class="faq-answer">
               <p>
-                A segurança dos nossos passageiros é prioridade absoluta. Navegamos sob rigorosa supervisão da Capitania dos Portos (Marinha do Brasil). Caso a Capitania feche a barra de Arraial do Cabo por ressaca ou ventos fortes impossibilitando a navegação segura, você poderá remarcar para outra data de sua conveniência ou solicitar o reembolso integral da sua reserva.
+                Navegamos seguindo as determinações da Capitania dos Portos (Marinha do Brasil). Se a Capitania fechar a barra de Arraial do Cabo por ressaca ou ventos fortes, você pode remarcar para outra data ou pedir o reembolso integral da reserva.
               </p>
             </div>
           </div>
@@ -2666,7 +2639,7 @@
             </button>
             <div class="faq-answer">
               <p>
-                Com certeza! Para chegar nas praias (Ilha do Farol e Prainhas do Pontal), nós utilizamos nosso bote de apoio motorizado que leva você confortavelmente até onde a água bate no tornozelo. Além disso, fornecemos espaguetes flutuadores e coletes homologados para quem quiser boiar na Praia do Forno com total tranquilidade sob a supervisão dos marinheiros.
+                Sim. Para descer na Ilha do Farol e nas Prainhas do Pontal, usamos o bote motorizado que deixa os passageiros onde a água bate no tornozelo. Também temos coletes salva-vidas e espaguetes flutuadores para quem quiser entrar na água na Praia do Forno com tranquilidade.
               </p>
             </div>
           </div>
@@ -2696,7 +2669,7 @@
             </button>
             <div class="faq-answer">
               <p>
-                Não é permitido o embarque com coolers, isopores térmicos ou bebidas alcoólicas próprias. Dispomos de um bar completo a bordo com caipirinhas, drinks, cervejas, refrigerantes, água mineral e petiscos com preços justos e serviço de bordo atencioso. Garrafinhas de água individuais para uso pessoal são permitidas.
+                Não é permitido embarcar com cooler, isopor ou bebidas alcoólicas de fora. O barco tem bar a bordo com caipirinhas, cervejas, refrigerantes, água e petiscos. Garrafinha de água individual é liberada.
               </p>
             </div>
           </div>
@@ -2727,17 +2700,13 @@
             <span class="section-badge light">Local de Embarque</span>
             <h3>Cais da Marina dos Pescadores • Praia dos Anjos</h3>
             <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6;">
-              O ponto de partida de todos os nossos passeios é no píer principal de Arraial do Cabo. Nossa equipe devidamente uniformizada estará te esperando no ponto de encontro combinado.
+              O embarque acontece no píer principal da Praia dos Anjos. Nossa equipe uniformizada recebe você no cais para orientar o acesso ao barco.
             </p>
 
             <ul class="location-details-list">
               <li>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                 <span><strong>Endereço:</strong> Praia dos Anjos (Cais da Marina dos Pescadores), Arraial do Cabo - RJ, CEP 28930-000</span>
-              </li>
-              <li>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                <span><strong>Horários de Saída:</strong> Saídas diárias pela manhã (~09:30) e pela tarde (~14:00)</span>
               </li>
               <li>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
@@ -2759,8 +2728,8 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg>
                 Embarcação Oficial Pérola Negra
               </span>
-              <h4 class="location-boat-title">O Barco mais Icônico de Arraial</h4>
-              <p class="location-boat-desc">Te esperamos no cais da Praia dos Anjos com nossa tripulação uniformizada para um dia inesquecível.</p>
+              <h4 class="location-boat-title">O Barco Temático de Arraial do Cabo</h4>
+              <p class="location-boat-desc">Nossa tripulação aguarda você no cais da Praia dos Anjos para 4 horas de mar cristalino.</p>
             </div>
           </div>
         </div>
@@ -2773,16 +2742,12 @@
         <div class="final-cta-card reveal">
           <div class="final-cta-bg" style="background-image: url('img/barco-aereo-perola-negra.jpg');" aria-hidden="true"></div>
           <div class="final-cta-content">
-            <span class="section-badge">Próximas Saídas Diárias</span>
-            <h2>Pronto para Navegar no <span class="highlight">Pérola Negra</span>?</h2>
+            <span class="section-badge">Saídas Diárias</span>
+            <h2>Garanta Seu Lugar no <span class="highlight">Pérola Negra</span></h2>
             <p>
-              Consulte a disponibilidade de vagas em tempo real pelo WhatsApp com atendimento humano e garanta o melhor passeio de barco em Arraial do Cabo para você e sua família.
+              Fale direto com nossa equipe pelo WhatsApp, confira as vagas para a data da sua viagem e receba todas as orientações para o embarque.
             </p>
             <div style="display:flex; flex-wrap:wrap; gap:16px; font-size:0.88rem; color:#cbd5e1;">
-              <span style="display:inline-flex; align-items:center; gap:6px;">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-caribe-cyan)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Saídas Manhã (~09:30) e Tarde (~14:00)
-              </span>
               <span style="display:inline-flex; align-items:center; gap:6px;">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-caribe-cyan)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 Capacidade Homologada pela Marinha
@@ -2798,7 +2763,7 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
               </svg>
-              Consultar Vagas no WhatsApp
+              Reservar Minha Vaga no WhatsApp
             </a>
             <span style="font-size:0.82rem; color:#94a3b8; display:flex; align-items:center; gap:6px;">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
@@ -2816,9 +2781,9 @@
       <div class="footer-grid">
         <!-- Coluna Marca -->
         <div class="footer-brand">
-          <h4>BARCO PÉROLA NEGRA</h4>
+          <h4>Barco Pérola Negra</h4>
           <p>
-            A experiência de passeio de barco mais emblemática e animada de Arraial do Cabo - RJ. Segurança da Marinha do Brasil e memórias inesquecíveis pelo Caribe Brasileiro.
+            Passeio de barco temático em Arraial do Cabo - RJ com segurança vistoriada pela Marinha do Brasil, roteiro pelas principais praias e atendimento direto pelo WhatsApp.
           </p>
           <div class="footer-social-links">
             <a href="https://www.instagram.com/perolanegraarraial/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Siga o Barco Pérola Negra no Instagram">
@@ -2888,7 +2853,7 @@
   <!-- 13. BOTÃO FLUTUANTE DE WHATSAPP (AÇÃO DIRETA) -->
   <aside class="whatsapp-float" aria-label="Atendimento rápido pelo WhatsApp">
     <div class="whatsapp-tooltip" id="whatsappTooltip">
-      👋 Dúvidas? Fale com nossa tripulação!
+      Dúvidas sobre o passeio? Fale conosco
     </div>
     <a href="https://wa.me/5522998225318?text=Ol%C3%A1!%20Estou%20no%20site%20do%20Barco%20P%C3%A9rola%20Negra%20e%20quero%20tirar%20d%C3%BAvidas%20sobre%20o%20passeio." target="_blank" rel="noopener noreferrer" class="whatsapp-btn-circle" aria-label="Abrir conversa no WhatsApp">
       <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
